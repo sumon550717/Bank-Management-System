@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f8ff;
+}
+
+h1 {
+  color: #333;
+}
+
+.menu {
+  margin-top: 50px;
+}
+
+.menu a {
+  display: block;
+  padding: 12px;
+  margin: 10px auto;
+  width: 200px;
+  text-decoration: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+}
+
+.menu a:hover {
+  background: #0056b3;
+}

@@ -1,0 +1,10 @@
+BankManagementSystem/
+│── index.html        → Homepage
+│── styles.css        → Styling
+│── create.html       → Create Account Form
+│── deposit.html      → Deposit Form
+│── withdraw.html     → Withdraw Form
+│── balance.html      → Balance Check
+│
+└── src/
+    └── BankApp.java  → Java backend logic
