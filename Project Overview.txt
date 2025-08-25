@@ -1,0 +1,21 @@
+🔹 Project Overview
+
+A simple Bank Management System that allows users to:
+
+Create an account
+
+View account details
+
+Deposit money
+
+Withdraw money
+
+Check balance
+
+Tech Used:
+
+Frontend: HTML, CSS (for UI)
+
+Backend: Java (Servlets / JDBC / Core Java Console Simulation)
+
+Database (Optional): MySQL / In-Memory using HashMap
